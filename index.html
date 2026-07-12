@@ -921,7 +921,7 @@
                             </div>
                             <div>
                                 <label class="block text-xs font-semibold text-[var(--text)] mb-1.5">Nomor HP <span class="text-red-500">*</span></label>
-                                <input type="tel" id="nomorHP" class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl text-sm" placeholder="Contoh: 081234567890" required>
+                                <input type="tel" id="nomorHP" class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl text-sm" placeholder="Contoh: 0858 5610 6605" required>
                                 <p class="text-red-500 text-xs mt-1 hidden" id="errHP"></p>
                             </div>
                             <div>
@@ -1089,7 +1089,7 @@
                         </div>
                         <div>
                             <h4 class="font-bold text-[var(--text)] text-sm mb-1">WhatsApp</h4>
-                            <a href="https://wa.me/6281234567890" target="_blank" class="text-sm text-[var(--primary)] font-semibold hover:underline">0812-3456-7890</a>
+                            <a href="https://wa.me/6281234567890" target="_blank" class="text-sm text-[var(--primary)] font-semibold hover:underline">0858-5610-6605</a>
                             <p class="text-xs text-[var(--text-secondary)] mt-0.5">Klik untuk langsung chat</p>
                         </div>
                     </div>
@@ -1422,7 +1422,7 @@
         // Nomor HP
         const hp = document.getElementById('nomorHP').value.trim();
         if (!hp) { showError('errHP', 'Nomor HP wajib diisi.'); isValid = false; }
-        else if (!/^08\d{8,11}$/.test(hp)) { showError('errHP', 'Format HP tidak valid (contoh: 081234567890).'); isValid = false; }
+        else if (!/^08\d{8,11}$/.test(hp)) { showError('errHP', 'Format HP tidak valid (contoh: 0858 5610 6605).'); isValid = false; }
 
         // Email
         const email = document.getElementById('email').value.trim();
